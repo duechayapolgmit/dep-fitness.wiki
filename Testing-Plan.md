@@ -32,7 +32,7 @@ Each environment will serve different types of tests. With three environments, t
 - **Staging** - this environment will include acceptance testing and usability testing. These will be focused on testing the application if it fits with the requirements laid out before the development of the application or specific features of the application, as well as quality and satisfaction of the application.
     - Load testing and stress testing may also be performed here, to test how the application handle the potential traffic and load on the application.
 - **Production** - this environment will include performance testing and security testing. These are to make sure that the application is working as intended both in terms of performance (response times, hardware utilisation) and security (data security, etc.)
-    - On-going tests, scheduled when load on production is small
+    - On-going tests, should be scheduled when load on production is small
 
 # Tools
 
